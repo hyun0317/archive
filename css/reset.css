@@ -1,0 +1,64 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+  color: inherit; /*부모 요소의 해당 속성을 상속*/
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  padding: 0;
+  margin: 0;
+}
+
+ul,
+ol,
+li {
+  margin: 0;
+  padding: 0;
+}
+
+li {
+  list-style: none;
+}
+
+address,
+em {
+  font-style: normal;
+}
+
+button {
+  cursor: pointer;
+  line-height: 1.2;
+}
+
+button:focus,
+input:focus {
+  outline: none;
+}
+
+:root {
+  --main-font-color: #343434;
+  --main-bg-color: #efefef;
+  --dark-font-color: #e1e1df;
+  --dark-bg-color: #2c2c2c;
+}

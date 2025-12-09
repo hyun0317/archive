@@ -1,0 +1,19 @@
+{
+  "ticket": {
+    "name": "MEGABOX",
+    "no": "#01",
+    "skill": ["HTML", "CSS", "JavaScript", "Clone", "PC"],
+    "price": ["1.94", "10.90", "3.74", "6.69", "4.80"],
+    "satisfaction": "AVERAGE",
+    "site": "www.megabox-clone.netlify.app"
+  },
+
+  "card": {
+    "name": "EZL",
+    "no": "#02",
+    "skill": ["HTML", "CSS", "JavaScript", "GSAP", "Clone", "RWD"],
+    "price": ["3.44", "7.20", "14.40", "2.19", "7.88", "10.89"],
+    "satisfaction": "GOOD",
+    "site": "www.ezl-clone.netlify.app"
+  }
+}
